@@ -1,19 +1,19 @@
 {
-    "version": "0.18.1",
+    "version": "0.18.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TacoContent/ironstate/releases/download/v0.18.1/ironstate_0.18.1_windows_amd64.zip",
+            "url": "https://github.com/TacoContent/ironstate/releases/download/v0.18.2/ironstate_0.18.2_windows_amd64.zip",
             "bin": [
                 "ironstate.exe"
             ],
-            "hash": "ea1100450e8a038d819cbc6b39b962239e5539ab01665af6c8e57c2bf6b32bef"
+            "hash": "4b83820bfdb27b4726cbe0f85f0f545892d9396fe93e63d17961b28f3b15eb51"
         },
         "arm64": {
-            "url": "https://github.com/TacoContent/ironstate/releases/download/v0.18.1/ironstate_0.18.1_windows_arm64.zip",
+            "url": "https://github.com/TacoContent/ironstate/releases/download/v0.18.2/ironstate_0.18.2_windows_arm64.zip",
             "bin": [
                 "ironstate.exe"
             ],
-            "hash": "9eaa46245c47b3af575929ea360a77279c3d5886cc9b034c291b1f4255aeab33"
+            "hash": "eb2f1c3669a7e545c986c62d3aa7eeec2689180eea6b365bc890fee9bd7fb529"
         }
     },
     "homepage": "https://github.com/TacoContent/ironstate",
