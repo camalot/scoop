@@ -1,19 +1,19 @@
 {
-    "version": "2.8.3",
+    "version": "2.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/camalot/xget/releases/download/v2.8.3/xget_2.8.3_windows_amd64.zip",
+            "url": "https://github.com/camalot/xget/releases/download/v2.9.0/xget_2.9.0_windows_amd64.zip",
             "bin": [
                 "xget.exe"
             ],
-            "hash": "364bd6daba298947cb3636e64aad96233364be42ddc7e5253676c59e027a400a"
+            "hash": "d8b5e40de2c885337d78720ad04c35ee059a15bf7efea2eb53576ed3128e2edb"
         },
         "arm64": {
-            "url": "https://github.com/camalot/xget/releases/download/v2.8.3/xget_2.8.3_windows_arm64.zip",
+            "url": "https://github.com/camalot/xget/releases/download/v2.9.0/xget_2.9.0_windows_arm64.zip",
             "bin": [
                 "xget.exe"
             ],
-            "hash": "b7fdcb153d0d1f0a62cb9884a4ba9e53f5f1ddc63e2008883aefcb6b2f440a17"
+            "hash": "85d1c9b5937c8785cad7369d07fddc11a0d452ff7af679b1da18790db79b3e99"
         }
     },
     "homepage": "https://github.com/camalot/xget",
