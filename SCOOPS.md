@@ -38,6 +38,18 @@ Once the bucket is added, you can install any of the apps listed below:
       </td>
     </tr>
     <tr>
+      <td><strong><a href="https://github.com/camalot/forgejo-sbx-runner">sbx-runner</a></strong></td>
+      <td>Runs Forgejo Actions jobs inside disposable Windows Sandboxes.</td>
+      <td><code>1.0.0</code></td>
+      <td></td>
+      <td><a href="sbx-runner.json">JSON</a></td>
+    </tr>
+    <tr>
+      <td colspan="5">
+        <pre><code>scoop install sbx-runner</code></pre>
+      </td>
+    </tr>
+    <tr>
       <td><strong><a href="https://stream-pulse.cloud">stream-pulse</a></strong></td>
       <td>Stream Pulse is a tool for managing and automating interactions with connected services.</td>
       <td><code>0.1.0</code></td>
